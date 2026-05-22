@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-brand-red hover:bg-brand-red-dark text-white font-bold py-3 px-6 rounded-full transition-all duration-200 active:scale-95;
+  }
+  .btn-dark {
+    @apply bg-brand-dark hover:bg-gray-800 text-white font-bold py-3 px-6 rounded-full transition-all duration-200 active:scale-95;
+  }
+  .btn-outline {
+    @apply border-2 border-brand-red text-brand-red hover:bg-brand-red hover:text-white font-bold py-3 px-6 rounded-full transition-all duration-200 active:scale-95;
+  }
+  .section-title {
+    @apply text-2xl md:text-4xl font-black text-brand-dark tracking-tight;
+  }
+  .product-tag-ban-chay {
+    @apply bg-brand-red text-white text-xs font-bold px-2 py-0.5 rounded;
+  }
+  .product-tag-sale {
+    @apply bg-orange-500 text-white text-xs font-bold px-2 py-0.5 rounded;
+  }
+  .product-tag-moi {
+    @apply bg-green-600 text-white text-xs font-bold px-2 py-0.5 rounded;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .text-shadow {
+    text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  }
+}
+
+/* Custom scrollbar for cart */
+.cart-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.cart-scroll::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+.cart-scroll::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 2px;
+}
